@@ -32,6 +32,8 @@ bun cli.ts send <peer-id> <message>
 bun cli.ts kill-broker
 ```
 
+**Stop and confirm before running `bun cli.ts kill-broker`.** It tears down the shared broker daemon, which other connected Claude Code peer instances depend on. Only run it after explicit user confirmation.
+
 ## Bun
 
 Default to using Bun instead of Node.js.
